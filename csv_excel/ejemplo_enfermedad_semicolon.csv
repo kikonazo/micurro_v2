@@ -1,0 +1,4 @@
+ID;Empleado;Fecha Inicio;Fecha Fin Estimada;Fecha Fin Real;Tipo;Motivo;Descripción;Estado;Días Estimados;Días Reales;Fecha Registro;Documento
+1;Ana Martín;15/09/2025;25/09/2025;23/09/2025;Baja médica;Gripe;Proceso gripal;Finalizada;10;8;16/09/2025;doc_001.pdf
+2;Pedro Ruiz;20/09/2025;30/09/2025;;Baja médica;Lesión;Lesión en espalda;Activa;10;;21/09/2025;doc_002.pdf
+3;Laura Sánchez;01/10/2025;15/10/2025;12/10/2025;Baja médica;Cirugía;Operación menor;Finalizada;14;11;02/10/2025;doc_003.pdf

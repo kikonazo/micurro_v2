@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist-old/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/*.log
+
+# Base de datos (si quieres excluirla del repo)
+# Descomenta la siguiente línea si NO quieres subir la BD al repo
+# data/db/*.db
+
+# Backups
+data/backups/
+
+# Exports temporales
+data/exports/*.xlsx
+data/exports/*.pdf
+data/exports/*.csv
+
+# PyInstaller
+*.spec.bak
+build/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales
+*.tmp
+*.temp
+~*
+
+# Configuraciones locales sensibles (si las hay)
+# data/config/smtp_passwords.json

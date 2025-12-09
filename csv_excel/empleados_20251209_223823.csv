@@ -1,0 +1,26 @@
+﻿ID;Nombre;Apellidos;Email;Teléfono;Departamento;Puesto;Fecha Alta;Fecha Baja;Activo;Empresa;Notas
+51;UZAK;A.;uzak@empresa.com;660370170;MP;Tecnico;1992-01-01;;Sí;NMPC;Nacimiento: 1970-01-01
+44;WENSVEEN;ANM;wensveen@trabajo.com;737383641;LP;Supervisor;1990-01-01;;Sí;NMPC;Nacimiento: 1965-01-01
+31;JONG;DE D;jong@empresa.com;736252439;SK;Tecnico;2000-01-01;;Sí;NMPC;Nacimiento: 1972-01-01
+42;VARA;DE LA E;vara@trabajo.com;734544980;MP;Tecnico;2022-08-01;;Sí;NMPC;Nacimiento: 1974-03-10
+34;OSEI-OWUSU;E;osei-owusu@micurro.es;623911355;WW;Encargado;2000-01-01;;Sí;NMPC;Nacimiento: 1970-01-01
+41;HILALI;EL E.R;hilali@micurro.es;758337792;LP;Tecnico;2000-01-01;;Sí;NMPC;Nacimiento: 1975-01-01
+43;VERSTEEG;EM;versteeg@trabajo.com;781604126;LF;Operario;1985-01-01;;Sí;NMPC;Nacimiento: 1962-01-01
+27;ROGER;FONSECA;roger@trabajo.com;778378283;SC;Operario;2023-01-01;;Sí;STARTPEOPLE;Nacimiento: 1976-01-01
+45;ERROL;Fernandez Gonzalez;errol@micurro.es;657675239;LF;Operario;2021-01-01;;Sí;STARTPEOPLE;Nacimiento: 1960-01-01
+28;ENRIQUE;Fernandez Martin;enrique@micurro.es;667780361;RCY;Tecnico;2022-08-01;;Sí;NMPC;Nacimiento: 1974-03-10
+49;CHARLES;Fernandez Ruiz;charles@trabajo.com;752369894;MP;Operario;2025-09-01;;Sí;STARTPEOPLE;Nacimiento: 2002-01-01
+46;ROGER;Fernandez Ruiz;roger@trabajo.com;699422077;MP;Administrativo;2023-01-01;;Sí;STARTPEOPLE;Nacimiento: 1976-01-01
+40;USAK;Garcia Hernandez;usak@empresa.com;660268347;WW;Supervisor;1992-01-01;;Sí;NMPC;Nacimiento: 1970-01-01
+48;ANTHONY;Gonzalez Perez;anthony@empresa.com;772192531;WW;Operario;2025-03-01;;Sí;STARTPEOPLE;Nacimiento: 2000-01-01
+37;RISTIE;HA;ristie@trabajo.com;722473426;RV;Tecnico;1990-01-01;;Sí;NMPC;Nacimiento: 1971-01-01
+38;ROORDA;J;roorda@trabajo.com;748207758;LF;Supervisor;1995-01-01;;Sí;NMPC;Nacimiento: 1971-01-01
+30;HEIJNE;M;heijne@micurro.es;780312846;RCY;Supervisor;2000-01-01;;Sí;NMPC;Nacimiento: 1976-01-01
+50;DJAVAN;Martin Martin;djavan@trabajo.com;610846500;SC;Encargado;2025-10-01;;Sí;STARTPEOPLE;Nacimiento: 2000-01-01
+36;PROCHNIAK;P;prochniak@empresa.com;709821191;SC;Encargado;2010-01-01;;Sí;NMPC;Nacimiento: 1975-01-01
+33;NARAIN;PC;narain@micurro.es;632322897;RT;Tecnico;1985-01-01;;Sí;NMPC;Nacimiento: 1964-01-01
+32;KILIC;R;kilic@trabajo.com;756356517;LF;Operario;2000-01-01;;Sí;NMPC;Nacimiento: 1970-01-01
+35;PATEROK;R;paterok@trabajo.com;672266593;LP;Encargado;2010-01-01;;Sí;NMPC;Nacimiento: 1979-01-01
+29;BLINKER;R.;blinker@trabajo.com;681542333;WW;Encargado;2000-01-01;;Sí;NMPC;Nacimiento: 1966-01-01
+47;TOMMASO;Sanchez Martin;tommaso@trabajo.com;704191754;RV;Tecnico;2024-01-01;;Sí;STARTPEOPLE;Nacimiento: 1995-01-01
+39;ROTGANS;W.B;rotgans@trabajo.com;792240112;SC;Supervisor;2010-01-01;;Sí;NMPC;Nacimiento: 1975-01-01

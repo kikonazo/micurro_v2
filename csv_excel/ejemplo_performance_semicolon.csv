@@ -1,0 +1,4 @@
+ID;Empleado;Fecha;Contenedores;Líneas;Turno;Observaciones;Horas Trabajadas;Fecha Registro;Validado;Departamento;Cont/Hora;Lín/Hora;Lín/Contenedor
+1;Juan Pérez;01/10/2025;120;450;Mañana;Buen rendimiento;8;02/10/2025;Sí;LP;15.00;56.25;3.75
+2;María García;01/10/2025;95;380;Tarde;Trabajo normal;8;02/10/2025;Sí;MP;11.88;47.50;4.00
+3;Carlos López;02/10/2025;110;420;Noche;Excelente día;7.5;03/10/2025;Sí;LF;14.67;56.00;3.82
